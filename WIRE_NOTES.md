@@ -1,7 +1,7 @@
-# Wire notes, 4 December 2026
+# Wire notes, 5 December 2026
 
-- No Wire items added. Searches for 3–4 December 2026 found only aggregator and startup-blog roundups. I could not confirm any launch, shutdown, acquisition or ruling against a primary source, so I left them out.
+- No Wire items added. Searches for 4–5 December 2026 found only aggregator roundups. I could not confirm any launch, shutdown, acquisition or ruling against a primary source.
 - No tool entries changed.
-- Rolling refresh: tried Grok Build again. x.ai/build still returns HTTP 403, so I could not re-check its claims (free CLI, web and mobile app builder, Grok 4.7). The xAI release notes (docs.grok.com/docs/release-notes) show that `grok-build-0.1` reached end of life on 19 November 2026. The entry does not mention that model, so nothing in it is wrong. I left the file and its dates unchanged rather than mark it as checked.
-- Still overdue and not re-checked: Grok Build, Grok DeepSearch, Grok Imagine Video, HeyGen / Synthesia, Hy4 Preview, Ideogram, Kimi and others.
-- Not verified: an aggregator lists a Gemini 4 price change on 1 December and a delay to Anthropic's next model's pretraining. Both come from secondary trackers only. Nothing was added from them.
+- Checked Google's pricing page (aistudio.google.com/docs/pricing). It shows Gemini 4 Carbon at $4/$20 and Neon at $3/$15 per million tokens, and says Gemini 4 Argon requests will route to Carbon, billed at Carbon rates, from 15 December 2026. The page gives no announcement date, so I added no Wire item. The aggregator claim of a 1 December price change is not confirmed by the page. The Argon routing is worth a Wire item or tool update once the announcement date is found.
+- Rolling refresh: tried Grok DeepSearch (the most overdue after Grok Build). x.ai/grok returns HTTP 403, so I could not re-check it and left the file and its dates unchanged rather than mark it as checked.
+- Still overdue and not re-checked: Grok Build, Grok DeepSearch, Grok Imagine Video, HeyGen / Synthesia, Hy4 Preview, Ideogram, Kimi and others. Not verified: the delay to Anthropic's next model's pretraining (secondary trackers only).
