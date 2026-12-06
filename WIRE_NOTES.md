@@ -1,7 +1,7 @@
-# Wire notes, 5 December 2026
+# Wire notes, 6 December 2026
 
-- No Wire items added. Searches for 4–5 December 2026 found only aggregator roundups. I could not confirm any launch, shutdown, acquisition or ruling against a primary source.
-- No tool entries changed.
-- Checked Google's pricing page (aistudio.google.com/docs/pricing). It shows Gemini 4 Carbon at $4/$20 and Neon at $3/$15 per million tokens, and says Gemini 4 Argon requests will route to Carbon, billed at Carbon rates, from 15 December 2026. The page gives no announcement date, so I added no Wire item. The aggregator claim of a 1 December price change is not confirmed by the page. The Argon routing is worth a Wire item or tool update once the announcement date is found.
-- Rolling refresh: tried Grok DeepSearch (the most overdue after Grok Build). x.ai/grok returns HTTP 403, so I could not re-check it and left the file and its dates unchanged rather than mark it as checked.
-- Still overdue and not re-checked: Grok Build, Grok DeepSearch, Grok Imagine Video, HeyGen / Synthesia, Hy4 Preview, Ideogram, Kimi and others. Not verified: the delay to Anthropic's next model's pretraining (secondary trackers only).
+- Added one Wire item: Google's deprecation of Gemini 4 Argon (changelog entry dated 1 December; reroute to Carbon from 15 December). This resolves the open point from yesterday's notes. Confirmed on Google's AI Studio changelog, which also says introductory Carbon/Argon pricing ended on 30 November.
+- Updated the Gemini 4 Argon tool entry (file gemini-3-1-pro): removed the stale "Google still recommends Argon" line, added the deprecation and reroute, and set the new source and dates.
+- General searches for 1–6 December 2026 returned only aggregator pages and older material, so I added nothing else.
+- Rolling refresh: tried Grok Build (most overdue). x.ai/build returns HTTP 403, so I could not re-check it and left it and its dates unchanged. Grok DeepSearch and others on x.ai are likely blocked the same way; still overdue.
+- Not verified: the Argon behaviour on Gemini Enterprise Agent Platform and GitHub Copilot dates (secondary source only), so left out.
