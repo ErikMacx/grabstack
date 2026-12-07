@@ -1,7 +1,6 @@
-# Wire notes, 6 December 2026
+# Wire notes, 7 December 2026
 
-- Added one Wire item: Google's deprecation of Gemini 4 Argon (changelog entry dated 1 December; reroute to Carbon from 15 December). This resolves the open point from yesterday's notes. Confirmed on Google's AI Studio changelog, which also says introductory Carbon/Argon pricing ended on 30 November.
-- Updated the Gemini 4 Argon tool entry (file gemini-3-1-pro): removed the stale "Google still recommends Argon" line, added the deprecation and reroute, and set the new source and dates.
-- General searches for 1–6 December 2026 returned only aggregator pages and older material, so I added nothing else.
-- Rolling refresh: tried Grok Build (most overdue). x.ai/build returns HTTP 403, so I could not re-check it and left it and its dates unchanged. Grok DeepSearch and others on x.ai are likely blocked the same way; still overdue.
-- Not verified: the Argon behaviour on Gemini Enterprise Agent Platform and GitHub Copilot dates (secondary source only), so left out.
+- Added no Wire items. Searches for 1–7 December 2026 returned only trackers and aggregators (for example an Amazon "Ergo" open-weights model and a reported Anthropic flagship delay). None could be confirmed on a primary source, so I left them out.
+- Rolling refresh: Grok Build (most overdue). x.ai is still blocked (HTTP 403), but the xAI release notes at docs.grok.com opened. They confirm Grok 4.7 (500K context, $2/$6 per 1M tokens) and Grok 4.7 Fast only in Cursor and Grok Build. They also show `grok-build-0.1` reached end of life on 19 November 2026, which I added to the entry. I switched its source to the release notes.
+- I could not confirm the free CLI, the web and mobile app builder or the grok.me claims, so I left `updated` and `reviewed` unchanged. The entry is still overdue.
+- Grok DeepSearch: the release notes do not mention it. It is still unchecked.
