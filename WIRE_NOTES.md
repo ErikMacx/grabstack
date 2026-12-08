@@ -1,6 +1,6 @@
-# Wire notes, 7 December 2026
+# Wire notes, 2026-12-08
 
-- Added no Wire items. Searches for 1–7 December 2026 returned only trackers and aggregators (for example an Amazon "Ergo" open-weights model and a reported Anthropic flagship delay). None could be confirmed on a primary source, so I left them out.
-- Rolling refresh: Grok Build (most overdue). x.ai is still blocked (HTTP 403), but the xAI release notes at docs.grok.com opened. They confirm Grok 4.7 (500K context, $2/$6 per 1M tokens) and Grok 4.7 Fast only in Cursor and Grok Build. They also show `grok-build-0.1` reached end of life on 19 November 2026, which I added to the entry. I switched its source to the release notes.
-- I could not confirm the free CLI, the web and mobile app builder or the grok.me claims, so I left `updated` and `reviewed` unchanged. The entry is still overdue.
-- Grok DeepSearch: the release notes do not mention it. It is still unchecked.
+- No Wire items added. The search window (since 2026-12-01) turned up only rumours and aggregator posts, such as unconfirmed dates for Claude Opus 5.6 and Grok 4.8. I found no primary-source announcement to verify.
+- No tool entries changed and no new tool files created.
+- Rolling refresh: the most overdue non-Wire entry is `grok-deepsearch` (33 days overdue). I could not re-check it, because x.ai/grok and x.ai/news returned HTTP 403. I left its text and dates unchanged rather than set dates on something I had not checked. It stays overdue.
+- Not verified: the blog claim that Gemini 4 Argon pricing doubled on 1 December. The existing Argon deprecation item from 2026-12-01 was not touched.
