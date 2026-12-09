@@ -1,6 +1,6 @@
-# Wire notes, 2026-12-08
+# Wire notes, 2026-12-09
 
-- No Wire items added. The search window (since 2026-12-01) turned up only rumours and aggregator posts, such as unconfirmed dates for Claude Opus 5.6 and Grok 4.8. I found no primary-source announcement to verify.
+- Added one Wire item: Amazon Ergo open-weights release (1 December), checked against Amazon's own page. I left out the parameter count and licence name, which only secondary outlets give, and noted that Amazon's benchmark table has conflicting entries.
+- Not added, because I found only aggregator posts and no primary source I could open: Qwen4-35B-A3B, MiniMax M4, Gemini 4 Live, GPT-6.2 Cyber, Molmo 3, MAI-Transcribe-2.5.
 - No tool entries changed and no new tool files created.
-- Rolling refresh: the most overdue non-Wire entry is `grok-deepsearch` (33 days overdue). I could not re-check it, because x.ai/grok and x.ai/news returned HTTP 403. I left its text and dates unchanged rather than set dates on something I had not checked. It stays overdue.
-- Not verified: the blog claim that Gemini 4 Argon pricing doubled on 1 December. The existing Argon deprecation item from 2026-12-01 was not touched.
+- Rolling refresh: the most overdue non-Wire entry is still `grok-deepsearch`. x.ai/grok returned HTTP 403 again, so I could not re-check it and left its dates unchanged. It stays overdue.
