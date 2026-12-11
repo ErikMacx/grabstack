@@ -1,6 +1,6 @@
-# Wire notes, 2026-12-10
+# Wire notes, 2026-12-11
 
-- No Wire items added. Searches for 8–10 December 2026 found only aggregator roundups (the latest, Infotech's week of 30 November, is secondary) and no primary source I could open for a new event.
-- No tool entries changed and no new tool files created.
-- Rolling refresh: the most overdue non-Wire entry is still `grok-deepsearch`. x.ai/grok returned HTTP 403 again, so I could not re-check it and left its dates unchanged. It stays overdue.
-- Not verified: the Infotech note on Claude inference in AWS-run customer data centres and the OpenAI Salesforce plugin beta. Only a secondary summary was available.
+- Added one Wire item: Google's Nano Banana 3 launch (8 December), confirmed on Google's own blog post. No price was listed, so none is given.
+- Added a line to `nano-banana-pro` noting the newer model, but left its dates unchanged because I did not re-check the entry. Its old pricing and ranking figures were not re-checked, and the text says so. I did not create a new tool file for Nano Banana 3.
+- Rolling refresh: `grok-deepsearch` is still the most overdue entry. x.ai/grok returned HTTP 403 again, so I left its dates unchanged.
+- Not verified: other December items from aggregator pages (a "Claude Haiku 5.5" release, "GPT-6.2", a delayed Anthropic pretraining run). I found no primary source, so I left them out.
