@@ -1,6 +1,6 @@
-# Wire notes, 2026-12-12
+# Wire notes, 2026-12-13
 
-- Added one Wire item: OpenAI's GPT-6.3 Astra launch (11 December), from OpenAI's own announcement. Benchmark figures are OpenAI's and are labelled as such.
-- Updated `gpt-5-5` (the GPT-6.x Astra entry) to GPT-6.3 Astra, with a new source, `updated` and `reviewed`. I did not re-check GPT-6.2 Sol, and the text says so.
-- Rolling refresh: `grok-deepsearch` is still the most overdue entry. x.ai/grok returned HTTP 403 again. The Grok release notes (docs.grok.com) show no change to search or to Grok 4.7 pricing, but that does not cover the product-page claim, so I left its dates unchanged.
-- Not verified, so left out: a "Claude Duet" release (not on Anthropic's news page), plus Qwen4, MiniMax and Gemini 4 Live items that appeared only on aggregator sites.
+- No Wire items added. The search found no event dated 11–13 December that I could confirm from a primary source. The only new item since the last run (GPT-6.3 Astra) is already on the site.
+- No tool entries changed.
+- Rolling refresh: `grok-deepsearch` is still the most overdue entry. x.ai/grok returned HTTP 403 again, so I could not re-check the product page and left its dates unchanged.
+- Not verified, so left out: MiniMax M4 (3 December) and Qwen4-35B-A3B open weights (4 December). They appeared only on third-party trackers, not on the makers' pages.
