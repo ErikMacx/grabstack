@@ -1,6 +1,6 @@
-# Weekly review notes, 7 December 2026
+# Weekly review notes, 2026-12-15
 
-- Only two entries were re-checked in this run, out of well over 100 overdue. The rest were not re-checked, and their dates were left unchanged on purpose.
-- `kimi-k2-6` (file name kept): renamed to Kimi K3.1 Pro. Moonshot's launch post (opened) says it is a post-trained K3 with a 1M-token context, plus a Highspeed variant. Benchmarks are Moonshot's own. Not confirmed: the exact launch date (the post says "today"), whether the weights were published by the promised 4 November, the licence and the API price. The Kimi K3 Hugging Face page (opened) confirmed the K3 figures. The Wire item for K3 is unchanged.
-- `grok-build`: the release notes (opened) show no new changes since the last check except the end of life of `grok-build-0.1` (already noted). Dates reset.
-- Not done: the Landscape, the Learning pages (not due before 7 January 2027) and the overdue stacks. No new tools were added.
+- **Re-checked and updated (4 tool entries):** `claude-code` (now v2.1.347, 14 Dec; changelog and model-config page), `openai-codex` (GPT-6.3 Astra default in Codex CLI, ChatGPT/Codex shared allowance, 14 Dec; changelog), `claude-opus-4-8` (Opus 5.5; prices unchanged, no material change) and `deepseek-v4` (no newer release found; model card lists 763B weight files against the 552B in the entry, which I could not reconcile).
+- **Landscape:** dates moved to December 2026; added Amazon's Ergo open-weights release (1 Dec, Amazon's own figures) to the open-weights debate. No other debate re-scored, as I found no confirmed evidence to move them.
+- **Not done:** 99 entries are overdue and only 4 were re-checked, well short of the 25 allowed. The rest, including all 33 glossary terms, still show "review overdue". Learning pages were not re-checked (not the first Monday, no focus given).
+- **Could not verify:** `cursor.com/pricing` redirects to `grok.com/pricing`, so the Cursor entry was left unchanged. `x.ai/grok` returned 403. Third-party trackers' December claims (MiniMax M4, Qwen4-35B-A3B, FLUX 3.1 Video) remain unconfirmed from primary sources, so no gap tools were added.
