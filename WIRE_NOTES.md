@@ -1,6 +1,6 @@
-# Wire notes, 2026-12-17
+# Wire notes, 2026-12-18
 
-- No Wire items added. Searches for 16–17 December returned only aggregator trackers that contradict each other. I found no event I could confirm from a primary source. The newest item (GPT-6.3 Astra, 11 December) stands.
+- No Wire items added. A search for 17–18 December returned only aggregator release trackers, which contradict each other (for example on Gemini 4 Argon pricing and status). I found no event I could confirm from a primary source. The newest item (GPT-6.3 Astra, 11 December) stands.
 - No tool entries changed.
-- Rolling refresh: I tried `heygen-synthesia` (the third most overdue; the two ahead of it were checked or attempted on 16 December). HeyGen's blog confirms Avatar V (8 April 2026), and "175+ language video" appears only in a comparison post. It does not cover HeyGen Video, Video Agent or the 30 September launch. The Synthesia funding page I tried returned 404. I could not confirm the entry's main claims from a primary source, so I left its dates unchanged.
-- Not verified, so left out: Qwen4-35B-A3B, Gemini 4 Carbon/Argon price change, Claude Code 2.1.340, Midjourney V9, an Anthropic "Model 7" risk report and a delayed Anthropic pre-training run. All appeared only on aggregator sites.
+- Rolling refresh: I tried `grok-deepsearch` (the most overdue non-Wire entry). Searches returned only February 2025 launch coverage and nothing from 2026. I could not confirm the entry's current claims from a primary source, so I left its dates unchanged. It is still overdue.
+- Not verified, so left out: the Gemini 4 Carbon/Argon price and redirect details, FLUX 3.1 Video, Gemini 4 Live, Live Translate and a `glm-5.3-flash-cybersecurity` model. All appeared only on aggregator sites.
