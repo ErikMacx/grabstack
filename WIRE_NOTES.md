@@ -1,6 +1,6 @@
-# Wire notes, 2026-12-19
+# Wire notes, 2026-12-20
 
-- No Wire items added. Searches for 18–19 December returned only aggregator release trackers, which conflict with each other. I found no event I could confirm from a primary source. The newest item (GPT-6.3 Astra, 11 December) stands.
-- No other tool entries changed.
-- Rolling refresh: `grok-deepsearch` (most overdue). I checked the xAI API release notes (docs.grok.com). Grok 4.7 is still the newest model at the same price, and the notes do not mention DeepSearch. I kept the claim, set `updated` to today and `reviewed` to 2027-01-18, and added a "no material change" line.
-- Not verified, so left out: FLUX 3.1 Video, Gemini 4 Live, Gemini Transcribe 1, and a reported delay to an unnamed Anthropic frontier model. All appeared only on aggregator sites.
+- Added one Wire item: OpenAI's GPT-Live-1.2 voice model with live video (18 December). I read OpenAI's own announcement. The benchmark claims are OpenAI's, and the page gives no price.
+- No tool entries needed changing for it. I linked the item to `openai-codex` and `openai-dots`, which the post says use the model.
+- Rolling refresh: `grok-imagine-video` (most overdue). I checked the Artificial Analysis video leaderboards. It now ranks 29th for image-to-video and 25th–27th for text-to-video, far below the old figures. I updated the claim, metrics, dates and body.
+- Not verified, so left out: OpenAI's 14 December "Skydive" post (title only, no detail read), and the aggregator-only items from earlier notes (FLUX 3.1 Video, Gemini Transcribe 1, DeepSeek snapshot). I did not check the Anthropic, Google or Chinese-lab primary sites this run.
