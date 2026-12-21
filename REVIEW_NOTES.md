@@ -1,6 +1,6 @@
-# Weekly review notes, 2026-12-15
+# Weekly review notes, 2026-12-21
 
-- **Re-checked and updated (4 tool entries):** `claude-code` (now v2.1.347, 14 Dec; changelog and model-config page), `openai-codex` (GPT-6.3 Astra default in Codex CLI, ChatGPT/Codex shared allowance, 14 Dec; changelog), `claude-opus-4-8` (Opus 5.5; prices unchanged, no material change) and `deepseek-v4` (no newer release found; model card lists 763B weight files against the 552B in the entry, which I could not reconcile).
-- **Landscape:** dates moved to December 2026; added Amazon's Ergo open-weights release (1 Dec, Amazon's own figures) to the open-weights debate. No other debate re-scored, as I found no confirmed evidence to move them.
-- **Not done:** 99 entries are overdue and only 4 were re-checked, well short of the 25 allowed. The rest, including all 33 glossary terms, still show "review overdue". Learning pages were not re-checked (not the first Monday, no focus given).
-- **Could not verify:** `cursor.com/pricing` redirects to `grok.com/pricing`, so the Cursor entry was left unchanged. `x.ai/grok` returned 403. Third-party trackers' December claims (MiniMax M4, Qwen4-35B-A3B, FLUX 3.1 Video) remain unconfirmed from primary sources, so no gap tools were added.
+- **Re-checked and updated (1 tool entry):** `manus`. Manus's own blog confirms Manus 2.0 ranked first on the DesignArena slides leaderboard on 7 December 2026 (Elo 1315, narrowly ahead of Claude Opus 5.5 in Claude Code at 1311, over 2,400 blind comparisons). The report was prepared for Manus, so the entry says it is the maker's evidence. `source`, `updated` and `reviewed` are refreshed.
+- **Could not verify:** `docs.midjourney.com` and `perplexity.ai/changelog` returned 403, and `updates.midjourney.com` returned no post list. `midjourney-v8-1` and `perplexity` were left unchanged and still show "review overdue". A search suggests Niji V8 shipped on 25 November 2026, but I found no primary source, so I did not add it.
+- **Not done:** The run is well short of the 25 overdue entries allowed. The Landscape was not refreshed this run. The Learning pages were not re-checked (not the first Monday, no focus given). No gap tools were added.
+- `npm run build` passes.
