@@ -1,18 +1,16 @@
 ---
-name: Claude Opus 5.5
+name: Claude Opus 5.6
 maker: Anthropic
 category: frontier-models
 status: flagship
-claim: Anthropic's new leading model and recommended default, priced below Opus 5 ($4/$20 against $5/$25 per million tokens) and ahead of Fable 5.1 on Anthropic's own Terminal-Bench 4.0 result.
+claim: Anthropic's Opus model at $4/$20 per million tokens, released 21 December 2026. On Anthropic's own tests it scores 57.6% on FrontierCode 2.0 Main, against 47.3% for Opus 5.5.
 metrics:
-- Terminal-Bench 4.0 66.4%
+- FrontierCode 2.0 Main 57.6% (Anthropic's own)
 - $4/$20 per 1M tokens
-- Cache reads $0.20 per 1M tokens
-source: https://www.anthropic.com/claude-opus-5-5
-updated: '2026-12-15'
-reviewed: '2027-01-14'
+- Fast mode $8/$40
+source: https://www.anthropic.com/news/claude-opus-5-6
+updated: '2026-12-22'
+reviewed: '2027-01-21'
 ---
 
-Claude Opus 5.5, released on 22 September 2026, is the first model in Anthropic's Claude 5.5 family and the one Anthropic now tells developers to start with for most workloads. Since June the Opus line has moved from 4.8 through Opus 5, and Anthropic now also sells a pricier top tier, Claude Fable 5.1 ($10/$50 per million tokens), plus a Mythos 5.1 variant with looser safeguards that is limited to vetted cyber-defence and life-sciences organisations. Opus 5.5 costs $4/$20 per million tokens with $0.20 cache reads, and on Anthropic's own tests beats Fable 5.1 on Terminal-Bench 4.0 (66.4% against 55.8%). For builders this means near-top-tier coding and agent performance at well under half Fable's price; Claude Sonnet 5.5 ($2/$10) is also now available.
-
-No material change found since 28 October 2026. Anthropic's page still lists the same prices. It also says Opus 5.5 now re-routes most cybersecurity tasks to Opus 4.8 under its safeguards.
+Claude Opus 5.6 was released on 21 December 2026 as `claude-opus-5-6`, on Anthropic's platform, AWS, Google Cloud and Microsoft Foundry. It keeps Opus 5.5's price of $4/$20 per million tokens. Anthropic's own results show gains over Opus 5.5, such as 73.0% against 69.2% on Terminal-Bench 4.1. Thinking is always on, and requests that disable it return an error. Fast mode costs $8/$40 and is on Google Cloud now, with Anthropic's own platform "coming soon". Claude Sonnet 5.6 ($2/$10) was released alongside it. Claude Fable 5.2 remains the pricier top tier at $8/$40.
