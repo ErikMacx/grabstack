@@ -1,6 +1,6 @@
-# Wire notes, 2026-12-22
+# Wire notes, 2026-12-23
 
-- Added two Wire items from primary pages: Anthropic's Claude Opus 5.6 and Sonnet 5.6 (21 December) and OpenAI's GPT-6.2 Cyber (21 December). Benchmarks are the makers' own.
-- Updated `claude-opus-4-8` (kept the file name) to Opus 5.6, with the new source, prices and dates.
-- Rolling refresh: `hy4-preview`. The model card confirms Apache 2.0 and 770B/49B/1M context, but shows no SWE-bench Pro score, so I removed that figure. Tencent launched the full Hy4 on 4 November (TechNode); its weights and licence were not confirmed.
-- Not verified, so left out: OpenAI "Introducing OpenAI Voyager" and "GPT-Ada" (listed on OpenAI's news page on 21 December, but the Voyager page URL I tried returned 404 and I found no description), Anthropic's Claude Duet and 3D Builds beyond the launch post, and unsourced tracker claims (Qwen4, MiniMax M4, Midjourney V9).
+- Added two Wire items from primary pages: OpenAI's ChatGPT for Financial Services update with GPT-6.3 Astra (22 December) and Anthropic's results from its 14-day AI self-improvement pause pilot (21 December). Benchmarks and compute figures are the makers' own.
+- No tool entries needed changing for these items.
+- Rolling refresh: `ideogram-4-0` (file name kept). Ideogram's own facts page lists Ideogram 4.6 (19 November) and the open-weight 4.6 Dev (9 December), so the entry now covers 4.6 with a new source. I removed the old Artificial Analysis Elo and ranking for 4.5 because I did not re-check them.
+- Not verified, so left out: OpenAI "Voyager" and "GPT-Ada" (listed on 21 December; I did not open their pages), the Canada office and safety cases posts, and Anthropic's constitution update and alignment post. Google's blog showed no dated items. Aggregator claims (Qwen4, MiniMax M4) were not confirmed.

@@ -1,15 +1,16 @@
 ---
-name: Ideogram 4.5
+name: Ideogram 4.6
 maker: Ideogram
 category: image-generation
 status: active
-claim: Ideogram 4.5 (30 Sep 2026) is an editing-first model built to stop drift across repeated edits, with native 2K output and edits up to 4,016 x 6,016 px, at about $0.03 to $0.22 per image.
+claim: Ideogram 4.6 (19 Nov 2026) is the current model, with output up to 4K. A 9.3B open-weight Dev version followed on 9 December 2026.
 metrics:
-- AA text-to-image Elo 1,013 (4.5 High)
-- $0.03–$0.22 per image (API)
-source: https://www.orcarouter.ai/blog/ideogram-4-5-launch-precise-edit-model
-updated: '2026-10-06'
-reviewed: '2026-11-05'
+- Output up to 4K
+- Ideogram 4.6 Dev open weights, 9.3B parameters (9 Dec 2026)
+- "API: one credit costs one US cent"
+source: https://ideogram.ai/llm-info/
+updated: '2026-12-23'
+reviewed: '2027-01-22'
 ---
 
-Ideogram 4.5 replaced 4.0 as the current model on 30 September 2026, aimed at multi-turn editing: Ideogram says it reduces drift and keeps detail across repeated edits, and edited crops stitch back into the original cleanly. It comes in four speeds (Turbo, Balanced, Quality, High) through Ideogram's app, its API and partners, and Runway added it to Runway MCP on 2 October. On Artificial Analysis it scores almost the same as 4.0 (Elo 1,013 against 1,011) and sits around 34th for text-to-image, partly because no public benchmark measures quality after many edits. Ideogram has said open weights for 4.5 are planned, but none had been published at launch.
+Ideogram 4.6 replaced 4.5 as the current model on 19 November 2026, according to Ideogram's own facts page. It supports output up to 4K. Ideogram 4.5, from 30 September 2026, was an editing-first model aimed at reducing drift across repeated edits. Ideogram 4.6 Dev, released on 9 December 2026, is the open-weight version. It has 9.3B parameters, and the quantised weights fit on one 24 GB GPU. The licence allows non-commercial use, and commercial use only while annual revenue is under US$1 million; above that, a written agreement with Ideogram is needed. Ideogram's pay-as-you-go credits start at $10, and API credits cost one US cent each. The earlier Artificial Analysis ranking for 4.5 was not re-checked for 4.6, so it has been removed.
