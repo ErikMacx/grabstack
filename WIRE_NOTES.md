@@ -1,6 +1,7 @@
-# Wire notes, 2026-12-23
+# Wire notes, 2026-12-24
 
-- Added two Wire items from primary pages: OpenAI's ChatGPT for Financial Services update with GPT-6.3 Astra (22 December) and Anthropic's results from its 14-day AI self-improvement pause pilot (21 December). Benchmarks and compute figures are the makers' own.
-- No tool entries needed changing for these items.
-- Rolling refresh: `ideogram-4-0` (file name kept). Ideogram's own facts page lists Ideogram 4.6 (19 November) and the open-weight 4.6 Dev (9 December), so the entry now covers 4.6 with a new source. I removed the old Artificial Analysis Elo and ranking for 4.5 because I did not re-check them.
-- Not verified, so left out: OpenAI "Voyager" and "GPT-Ada" (listed on 21 December; I did not open their pages), the Canada office and safety cases posts, and Anthropic's constitution update and alignment post. Google's blog showed no dated items. Aggregator claims (Qwen4, MiniMax M4) were not confirmed.
+- Added one Wire item: OpenAI's Voyager programme and GPT-Ada (21 December), from OpenAI's own page. The page carries no date, so the date comes from OpenAI's news listing. No pricing is given. Safety thresholds are OpenAI's own statements.
+- Rolling refresh: `limitless-bee`. Source is now TechCrunch's report of Amazon's Bee Frontier and Eclipse launch (15 October 2026). I could not re-check the Limitless/Meta side, so that text rests on earlier coverage and is flagged as such. A search mentioned a Meta Muse Charm; I did not confirm it, so it is left out.
+- Not refreshed: `midjourney-v8-1`. Midjourney's docs returned 403 and its updates pages were empty, so I kept its dates unchanged.
+- Not verified, so left out: OpenAI's "Animating worlds" (23 December) and "A Sonnet for Another Machine", the Canada office and safety cases posts, and Anthropic's constitution and alignment posts, Claude Conjectures (17 December) and the Arm hardware standard post (16 December). I did not open their pages.
+- Searches found no other 23 December launches.
