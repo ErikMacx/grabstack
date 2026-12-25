@@ -3,11 +3,11 @@ name: Manus Desktop
 maker: Manus
 category: computer-use
 status: active
-claim: Desktop screen-driving from Manus, which has run as an independent company since 11 Aug 2026 after China blocked Meta's planned acquisition.
+claim: Desktop agent from Manus, now called Manus Studio. Manus has been independent since 11 Aug 2026, after China blocked Meta's planned acquisition.
 metrics: []
-source: https://en.wikipedia.org/wiki/Manus_(AI_agent)
-updated: '2026-10-06'
-reviewed: '2026-11-05'
+source: https://www.infoworld.com/article/4228301/metas-ex-launches-agent-rival-to-metas-muse.html
+updated: '2026-12-25'
+reviewed: '2027-01-24'
 ---
 
-Manus Desktop brings Manus's general-purpose agent to the user's own computer. The main change since June is corporate: Meta's December 2025 agreement to buy Manus, reportedly for US$2–3 billion, was blocked by China's National Development and Reform Commission on 27 April 2026; Meta said on 15 June that it was cutting ties, and Manus announced on 11 August that it would operate as an independent company. We could not confirm current desktop features or pricing from Manus's own site, so check those before relying on them.
+Manus Desktop has become Manus Studio. InfoWorld reported on 29 September 2026 that Manus 2.0 turned the desktop app into a shared workspace for people and AI, with remote control tied to computer use, and added Cue, a separate personal-agent app. Meta's December 2025 agreement to buy Manus was blocked by China's National Development and Reform Commission in April 2026, and Manus has run as an independent company since August. We could not confirm pricing or current features from Manus's own site, so check those before relying on them.
