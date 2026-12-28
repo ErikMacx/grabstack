@@ -1,6 +1,7 @@
-# Wire notes, 2026-12-27
+# Wire notes, 2026-12-28
 
-- No Wire items added. Searches for 23–26 December returned only aggregator pages. Nothing new was confirmed from a primary or reputable source. The December launches they listed (GPT-6.3 Astra, DeepSeek V4.1 Flash, Gemini Helium, Claude 5.6, GPT-6.2 Cyber) already have Wire items.
-- No tool files changed. The rolling refresh target, `microsoft-copilot-zoom-ai-companion`, was not re-checked: Zoom's source page returned 403, so its dates are unchanged. It is still 52 days overdue.
-- Unverified and left out: a 20 December OpenAI report of a paused experimental model, and OpenAI's "Skydive" computer-control app. Both appeared only in secondary summaries.
-- Still open from the last run: a proper entry for MiniMax M4.
+- Added one Wire item: OpenAI's 23 December "Animating worlds" preview of GPT-Ada animation work, checked on openai.com. Access is limited to Voyager participants. The page gives no release date or pricing.
+- Checked Anthropic's news page. All items from 21 December onward already have Wire items. No other new OpenAI items were found after 23 December.
+- Rolling refresh: re-checked `microsoft-copilot-zoom-ai-companion`. The Zoom page confirms ZoomMate and a free tier but shows no price, so the $20 figure was dropped from the claim. Microsoft's Facilitator general availability dates conflict between sources, so the date was removed.
+- Could not verify: Zoom's investor release (403), and any Midjourney update (403). Searches for 27–28 December returned only aggregator pages.
+- Still open: a proper entry for MiniMax M4.
