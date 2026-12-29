@@ -1,15 +1,17 @@
 ---
-name: Midjourney V8.2
+name: Midjourney V9
 maker: Midjourney
 category: image-generation
 status: active
-claim: V8.2 became the default model on 24 July 2026, tuned for aesthetics, image quality and Personalization, and adds an Edit Model that replaces the older reference tools.
+claim: Midjourney has reportedly moved all users to V9, with a Thinking mode, a 4K upscaler and a new edit model; V8.2 stays selectable. Capability claims are Midjourney's own.
 metrics:
-- Default since 24 Jul 2026
-- 2K HD mode (from V8.1)
-source: https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version
-updated: '2026-10-06'
-reviewed: '2026-11-05'
+- V9 default since early Dec 2026 (reported)
+- 4K upscaler (replaces 2K)
+- Thinking mode
+- V8.2 still selectable
+source: https://letsdatascience.com/news/midjourney-moves-all-users-to-v9-image-model-with-thinking-m-db1acbf1
+updated: '2026-12-29'
+reviewed: '2027-01-28'
 ---
 
-Midjourney's own version notes list V8.2 (24 July 2026) as the default, describing its images as "more creative, bold, sophisticated, and edgy", with a new Edit Model replacing the previous reference tools. It builds on V8.1 (14 April 2026), which brought 2K HD generation and made standard jobs about four to five times faster. The V8 models do not appear on the Artificial Analysis text-to-image leaderboard, whose newest Midjourney entry is V7 Alpha, so there is no independent ranking behind its reputation for stylised, artistic images. The Edit Model matters most if you need to refine one image rather than re-roll until you get lucky.
+A news report dated 11 December 2026 says Midjourney moved its whole community to V9. It lists longer prompts, better text and simple diagrams, a Thinking mode for hard prompts, a new edit model that keeps faces and characters consistent, and a 4K upscaler. The report cites Midjourney's own updates page, which we could not open (it returned an error), so details come second-hand and sources differ on the exact date and on the edit model. The report found no independent benchmark of V9. V8.2 (24 July 2026) remains available as an option, and it matters if you rely on your existing personalisation and style codes, which are said to stay compatible.
