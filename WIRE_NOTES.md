@@ -1,5 +1,5 @@
-# Wire notes, 2026-12-31
+# Wire notes, 2027-01-01
 
-- No Wire items added. Searches for 30–31 December found no new verified events, so the quiet day gets no items.
-- Rolling refresh: `nano-banana-pro` re-checked against Google's pricing page. Pro is still $0.134 per 1K/2K image and $0.24 per 4K. Nano Banana 3 is listed from $0.0336 per 1K image. Source URL updated because the old one redirects; dates updated.
-- Could not verify: Artificial Analysis rankings for Pro (left as the October figures, and the text says so).
+- No Wire items added. Searches for 31 December–1 January returned only older or unreliable secondary sources, with no verified new event, so the quiet day gets no items.
+- Rolling refresh: `omi` re-checked against omi.me. The page now shows $129 for one pendant (was $179), 2–3 days of battery (was 10–14 hours) and a $29.99 Pro plan. Omi Glass and the "1,000 integrations" claim are not on the page, so they were removed. Dates updated.
+- Could not verify: whether the $129 is a discounted price (the page mentions $50 off per device at checkout).
