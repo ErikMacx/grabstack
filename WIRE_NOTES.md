@@ -1,5 +1,5 @@
-# Wire notes, 2027-01-01
+# Wire notes, 2027-01-02
 
-- No Wire items added. Searches for 31 December–1 January returned only older or unreliable secondary sources, with no verified new event, so the quiet day gets no items.
-- Rolling refresh: `omi` re-checked against omi.me. The page now shows $129 for one pendant (was $179), 2–3 days of battery (was 10–14 hours) and a $29.99 Pro plan. Omi Glass and the "1,000 integrations" claim are not on the page, so they were removed. Dates updated.
-- Could not verify: whether the $129 is a discounted price (the page mentions $50 off per device at checkout).
+- No Wire items added. Searches for 1–2 January found no verified primary-source event, so the quiet day gets no items.
+- Rolling refresh: `openclaw` re-checked against its GitHub releases page. Latest stable is 2026.12.27 (1 Jan 2027), with a 2027.1.1 beta and many plugin API deprecations. The old 391k-stars figure could not be re-verified, so it was removed. Dates updated.
+- Could not verify: current GitHub star count; the 2.0 claim text was kept as it still matches the August release.
